@@ -1,0 +1,19 @@
+{
+ "candidates": [
+  {
+   "id": "A",
+   "name": "The Tollkeeper's Ledger",
+   "text": "Name: The Tollkeeper's Ledger\nHook: You man the toll bridge between two kingdoms at war, and every traveller pays in a secret.\nCore loop: In the first thirty seconds you stop a merchant, weigh his secret against your ledger, and stamp his papers or send him back across the river while both kings' spies watch from the tollhouse window.\nWhy replay: Secrets you collect buy blackmail over both kings, travellers remember what you charged and return with worse secrets, every tenth crossing is a spy carrying a war-ending secret, and by run one hundred your ledger decides which kingdom survives."
+  },
+  {
+   "id": "B",
+   "name": "The Hundredth Burial",
+   "text": "Name: The Hundredth Burial\nHook: You are the gravedigger who buries the same man every night for a crime nobody will name, and every night he wakes earlier.\nCore loop: In the first thirty seconds you quietly dig his grave, lower the coffin, and read the eulogy before he sits up and asks what you buried with him.\nWhy replay: Each burial adds one line to his epitaph and one trick to his waking, the dead take notes, and he keeps one thing you buried, and on burial one hundred he stays awake and demands an answer for all ninety-nine."
+  },
+  {
+   "id": "C",
+   "name": "Chimney Sweep of Other People's Dreams",
+   "text": "Name: Chimney Sweep of Other People's Dreams\nHook: You sweep chimneys that open into strangers' dreams, and one dreamer is hunting you through them.\nCore loop: In the first thirty seconds you climb a chimney, drop into a stranger's dream, and sweep its crooked thought before the dreamer turns around.\nWhy replay: Dreamers remember you and lock their chimneys, the hunter learns which flues you favour and waits inside them, every tenth chimney is a nightmare, the dreamer awake and the rules flip, and by run one hundred you must sweep the hunter's dream, and the soot follows you home."
+  }
+ ]
+}

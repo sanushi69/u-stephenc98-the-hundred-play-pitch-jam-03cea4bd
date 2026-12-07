@@ -1,0 +1,1 @@
+{"attempts":1,"error":"read timeout after ~90s (TimeoutError in ssl read); no verdict returned, no retry per instructions","model":"deepseek/deepseek-v4.1-flash-1017-free (default)","note":"Second judge unavailable; builder's own pairwise gate decides alone (candidate B passes 10/10 generous, 8/10 strict).","provider":"tokenrouter","status":"unavailable","verdict":null}
